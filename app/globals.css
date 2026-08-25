@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fbfcfb;
+  color: #3f5654;
+}
+
+.container-x {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.eyebrow {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #0f6b5c;
+}
+
+.faq-item[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+::selection {
+  background: #c9a24b;
+  color: #0b2b29;
+}
