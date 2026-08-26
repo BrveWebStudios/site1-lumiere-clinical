@@ -10,9 +10,14 @@ export default function Footer() {
             Lumière Dermatology &amp; Aesthetics
           </span>
         </div>
-        <p className="text-[12px] text-muted">
-          © {new Date().getFullYear()} Lumière Dermatology &amp; Aesthetics. Scottsdale, AZ. Demo site — not a real medical practice.
-        </p>
+        <div className="flex flex-col items-center gap-1 sm:items-end">
+          <p className="text-[12px] text-muted">
+            © {new Date().getFullYear()} Lumière Dermatology &amp; Aesthetics. Scottsdale, AZ. Demo site — not a real medical practice.
+          </p>
+          <p className="text-[11px] font-semibold uppercase tracking-wide text-primary">
+            Site by Brve Web Studios
+          </p>
+        </div>
       </div>
     </footer>
   );
